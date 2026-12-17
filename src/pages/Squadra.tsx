@@ -159,17 +159,35 @@ export default function Squadra({ onNavigate }: SquadraProps = {}) {
       <section id="quote-iscrizione" className="py-20 bg-black text-white">
         <div className="container mx-auto px-4">
           <div className="max-w-2xl mx-auto">
-            <h2 className="text-3xl font-montserrat text-center mb-8">Quote di Iscrizione</h2>
+            <h2 className="text-3xl font-montserrat text-center mb-8">Tesseramenti 2026/2027</h2>
 
             <div className="flex flex-col md:flex-row justify-center gap-8">
               {/* BOX FIDAL */}
               <div className="bg-sand rounded-lg p-10 border-2 border-sand-dark shadow-xl max-w-md w-full">
                 <h3 className="text-3xl font-montserrat mb-4 text-center">FIDAL</h3>
-                <div className="text-5xl font-bold mb-4 text-center">45€</div>
+                <div className="mb-6 space-y-5">
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-widest text-white/70 mb-2">Rinnovi</p>
+                    <div className="flex justify-between items-baseline gap-4 border-b border-white/20 pb-2">
+                      <span>No gadget</span><span className="text-3xl font-bold">45€</span>
+                    </div>
+                    <div className="flex justify-between items-baseline gap-4 pt-2">
+                      <span>Con maglia tecnica</span><span className="text-3xl font-bold">75€</span>
+                    </div>
+                  </div>
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-widest text-white/70 mb-2">Nuovi tesseramenti</p>
+                    <div className="flex justify-between items-baseline gap-4 border-b border-white/20 pb-2">
+                      <span>Con maglia cotone</span><span className="text-3xl font-bold">50€</span>
+                    </div>
+                    <div className="flex justify-between items-baseline gap-4 pt-2">
+                      <span>Con maglia tecnica e cotone</span><span className="text-3xl font-bold">80€</span>
+                    </div>
+                  </div>
+                </div>
                 <p className="text-white/90 mb-8 text-center">Valida per tutto l'anno solare</p>
                 <ul className="space-y-3 mb-8">
                   <li className="flex items-center gap-3"><Check className="w-5 h-5 text-white" /><span>Tutti i vantaggi inclusi</span></li>
-                  <li className="flex items-center gap-3"><Check className="w-5 h-5 text-white" /><span>Maglia ufficiale</span></li>
                   <li className="flex items-center gap-3"><Check className="w-5 h-5 text-white" /><span>Sconti su eventi</span></li>
                   <li className="flex items-center gap-3"><Check className="w-5 h-5 text-white" /><span>Assicurazione sportiva</span></li>
                   <li className="flex items-center gap-3"><Check className="w-5 h-5 text-white" /><span>Accesso gruppo WhatsApp</span></li>
@@ -185,12 +203,29 @@ export default function Squadra({ onNavigate }: SquadraProps = {}) {
               {/* BOX UISP */}
               <div className="bg-sand rounded-lg p-10 border-2 border-sand-dark shadow-xl max-w-md w-full">
                 <h3 className="text-3xl font-montserrat mb-4 text-center">UISP</h3>
-                <div className="text-5xl font-bold text-center">25€</div>
-                <p className="text-sm text-white/70 mb-4 text-center">(Rinnovo a 20€)</p>
+                <div className="mb-6 space-y-5">
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-widest text-white/70 mb-2">Rinnovi</p>
+                    <div className="flex justify-between items-baseline gap-4 border-b border-white/20 pb-2">
+                      <span>No gadget</span><span className="text-3xl font-bold">25€</span>
+                    </div>
+                    <div className="flex justify-between items-baseline gap-4 pt-2">
+                      <span>Con maglia tecnica</span><span className="text-3xl font-bold">55€</span>
+                    </div>
+                  </div>
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-widest text-white/70 mb-2">Nuovi tesseramenti</p>
+                    <div className="flex justify-between items-baseline gap-4 border-b border-white/20 pb-2">
+                      <span>Con maglia cotone</span><span className="text-3xl font-bold">30€</span>
+                    </div>
+                    <div className="flex justify-between items-baseline gap-4 pt-2">
+                      <span>Con maglia tecnica e cotone</span><span className="text-3xl font-bold">60€</span>
+                    </div>
+                  </div>
+                </div>
                 <p className="text-white/90 mb-8 text-center">Valida dal 1 Settembre al 31 Agosto</p>
                 <ul className="space-y-3 mb-8">
                   <li className="flex items-center gap-3"><Check className="w-5 h-5 text-white" /><span>Tutti i vantaggi inclusi</span></li>
-                  <li className="flex items-center gap-3"><Check className="w-5 h-5 text-white" /><span>Maglia ufficiale</span></li>
                   <li className="flex items-center gap-3"><Check className="w-5 h-5 text-white" /><span>Sconti su eventi</span></li>
                   <li className="flex items-center gap-3"><Check className="w-5 h-5 text-white" /><span>Assicurazione sportiva</span></li>
                   <li className="flex items-center gap-3"><Check className="w-5 h-5 text-white" /><span>Accesso gruppo WhatsApp</span></li>
